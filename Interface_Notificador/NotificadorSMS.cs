@@ -6,11 +6,11 @@ using System.Threading.Tasks;
 
 namespace Interface_Notificador
 {
-    internal class NotificadorEmail : INotificador
+    public class NotificadorSMS : INotificador
     {
         public void Enviar(string destinatario, string mensagem)
         {
-            Console.WriteLine($"A mensagem: \" {mensagem} \" foi enviada para {destinatario} (Via EMAIL)");
+            Console.WriteLine($"{destinatario} recebeu \" {mensagem} \" via SMS");
         }
     }
 }

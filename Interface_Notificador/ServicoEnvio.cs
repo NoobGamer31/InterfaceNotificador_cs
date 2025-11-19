@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Interface_Notificador
 {
-    internal class ServicoEnvio
+    public class ServicoEnvio
     {
         private readonly INotificador notificador;
         public ServicoEnvio(INotificador notificador)
